@@ -1,0 +1,6 @@
+[comments]
+policy = "strict"
+
+[docs]
+paths = ["docs/**/*.md", "README.md"]
+watch = ["tokens/synergy.json", "scripts/build.mjs", "justfile"]
